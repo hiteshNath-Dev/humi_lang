@@ -1,0 +1,7 @@
+love mood = sad;
+
+IF (mood == sad) {
+    hug();
+    chocolate++;
+    say("I miss you ❤️");
+}
